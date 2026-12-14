@@ -221,7 +221,7 @@ const mainlineForks: ScenarioFile = {
             sender: "@alice:tardis",
             auth_events: ["$CREATE", "$ALICE", "$PL"],
             prev_events: ["$ALICE_NAME2", "$BOB_NAME2"],
-            content: { body: "Alice wins." },
+            content: { body: "Bob wins." },
             event_id: "$MERGE2",
         },
         {
