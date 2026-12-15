@@ -276,7 +276,7 @@ const mainlineForks: ScenarioFile = {
             $MERGE1: [
                 "Bob wins because his event has a higher origin_server_ts. Both events have the same mainline depth.",
             ].join("\n"),
-            $MERGE2: ["Both events have the same timestamp. Alice wins with a higher event ID (+ < / < 0-9 < A-Z < a-z)."].join(
+            $MERGE2: ["Both events have the same timestamp. Alice wins with a higher event ID (- < 0-9 < A-Z < _ < a-z)."].join(
                 "\n",
             ),
             $MERGE3: [
@@ -448,7 +448,7 @@ const reverseTopologicalPowerOrdering: ScenarioFile = {
                 "Both Bob and Charlie have the same PL (50). Charlie's 'public' wins because his event has a higher origin_server_ts",
             ].join("\n"),
             $MERGE3: [
-                "Both events have the same timestamp. Bob's 'knock' wins because his event ID is greater than Charlie's (+ < / < 0-9 < A-Z < a-z)",
+                "Both events have the same timestamp. Bob's 'knock' wins because his event ID is greater than Charlie's (- < 0-9 < A-Z < _ < a-z)",
             ].join("\n"),
         },
         events: {},
