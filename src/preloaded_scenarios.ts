@@ -221,7 +221,7 @@ const mainlineForks: ScenarioFile = {
             sender: "@alice:tardis",
             auth_events: ["$CREATE", "$ALICE", "$PL"],
             prev_events: ["$ALICE_NAME2", "$BOB_NAME2"],
-            content: { body: "Alice wins." },
+            content: { body: "Bob wins." },
             event_id: "$MERGE2",
         },
         {
@@ -276,9 +276,9 @@ const mainlineForks: ScenarioFile = {
             $MERGE1: [
                 "Bob wins because his event has a higher origin_server_ts. Both events have the same mainline depth.",
             ].join("\n"),
-            $MERGE2: ["Both events have the same timestamp. Alice wins with a higher event ID (A < Z < a < z)."].join(
-                "\n",
-            ),
+            $MERGE2: [
+                "Both events have the same timestamp. Alice wins with a higher event ID (- < 0-9 < A-Z < _ < a-z).",
+            ].join("\n"),
             $MERGE3: [
                 "Bob's event has a higher timestamp but Alice wins because her event happened AFTER a change to the power levels.",
                 "This gives her event a higher 'mainline position' which is considered before the timestamp or event ID.",
@@ -448,7 +448,7 @@ const reverseTopologicalPowerOrdering: ScenarioFile = {
                 "Both Bob and Charlie have the same PL (50). Charlie's 'public' wins because his event has a higher origin_server_ts",
             ].join("\n"),
             $MERGE3: [
-                "Both events have the same timestamp. Bob's 'knock' wins because his event ID is greater than Charlie's (A < Z < a < z)",
+                "Both events have the same timestamp. Bob's 'knock' wins because his event ID is greater than Charlie's (- < 0-9 < A-Z < _ < a-z)",
             ].join("\n"),
         },
         events: {},
