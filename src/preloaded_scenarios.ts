@@ -276,9 +276,9 @@ const mainlineForks: ScenarioFile = {
             $MERGE1: [
                 "Bob wins because his event has a higher origin_server_ts. Both events have the same mainline depth.",
             ].join("\n"),
-            $MERGE2: ["Both events have the same timestamp. Alice wins with a higher event ID (- < 0-9 < A-Z < _ < a-z)."].join(
-                "\n",
-            ),
+            $MERGE2: [
+                "Both events have the same timestamp. Alice wins with a higher event ID (- < 0-9 < A-Z < _ < a-z).",
+            ].join("\n"),
             $MERGE3: [
                 "Bob's event has a higher timestamp but Alice wins because her event happened AFTER a change to the power levels.",
                 "This gives her event a higher 'mainline position' which is considered before the timestamp or event ID.",
